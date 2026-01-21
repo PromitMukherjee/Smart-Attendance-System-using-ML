@@ -1,0 +1,56 @@
+{
+    "Monday": {
+        "1": "C",
+        "2": "C",
+        "3": "Digital",
+        "4": "Digital",
+        "5": "C++",
+        "6": "null",
+        "7": "null"
+    },
+    "Tuesday": {
+        "1": "C++",
+        "2": "Project",
+        "3": "C practical",
+        "4": "null",
+        "5": "null",
+        "6": "null",
+        "7": "null"
+    },
+    "Wednesday": {
+        "1": "null",
+        "2": "null",
+        "3": "null",
+        "4": "null",
+        "5": "null",
+        "6": "null",
+        "7": "null"
+    },
+    "Thursday": {
+        "1": "C",
+        "2": "C Practical",
+        "3": "C Practical",
+        "4": "null",
+        "5": "null",
+        "6": "null",
+        "7": "null"
+    },
+    "Friday": {
+        "1": "DSA",
+        "2": "DSA",
+        "3": "C++",
+        "4": "null",
+        "5": "null",
+        "6": "null",
+        "7": "null"
+    },
+    "Saturday": {
+        "1": "C++",
+        "2": "DSA Practical",
+        "3": "C++",
+        "4": "null",
+        "5": "null",
+        "6": "null",
+        "7": "null"
+    }
+}

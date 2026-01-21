@@ -1,0 +1,56 @@
+{
+    "Monday": {
+        "1": "C++",
+        "2": "null",
+        "3": "Project",
+        "4": "Project",
+        "5": "null",
+        "6": "null",
+        "7": "null"
+    },
+    "Tuesday": {
+        "1": "null",
+        "2": "Theory of Computation",
+        "3": "Softwafre Engineering",
+        "4": "Database Management System",
+        "5": "null",
+        "6": "null",
+        "7": "null"
+    },
+    "Wednesday": {
+        "1": "null",
+        "2": "null",
+        "3": "Data Structure",
+        "4": "Computer Architecture",
+        "5": "Computer Network and Data Communication",
+        "6": "null",
+        "7": "null"
+    },
+    "Thursday": {
+        "1": "C",
+        "2": "null",
+        "3": "Operating System",
+        "4": "Database Management System",
+        "5": "Design and Analysis of Algorithm",
+        "6": "null",
+        "7": "null"
+    },
+    "Friday": {
+        "1": "Project",
+        "2": "Project",
+        "3": "Data Structure",
+        "4": "Multimedia",
+        "5": "null",
+        "6": "Computer Network and Data Communication",
+        "7": "Database Management System"
+    },
+    "Saturday": {
+        "1": "null",
+        "2": "AI/ML",
+        "3": "null",
+        "4": "JAVA",
+        "5": "null",
+        "6": "null",
+        "7": "Cyber Sccurity"
+    }
+}
